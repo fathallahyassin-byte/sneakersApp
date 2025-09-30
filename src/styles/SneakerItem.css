@@ -96,3 +96,9 @@
  transform: translateY(-7px); 
  box-shadow: 0 8px 25px rgba(255, 215, 0, 0.4);
 }
+.avis-details {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 10px;
+}

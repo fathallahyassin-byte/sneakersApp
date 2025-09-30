@@ -7,7 +7,8 @@ import runStar from '../assets/sneakers/chuckTaylor.jpg';
 import sneakersRouge from '../assets/sneakers/basketsPatch.jpg'; // Givenchy
 import basketsPatch from '../assets/sneakers/basketsPatch.jpg';
 import urbanStreet from '../assets/sneakers/basketsPatch.jpg';
-import airForce from '../assets/sneakers/airJordan.jpg'
+import airForce from '../assets/sneakers/airJordan.jpg';  
+import { useState } from 'react'
 
 export const sneakersList = [
   {
