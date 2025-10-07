@@ -1,9 +1,15 @@
 import '../styles/Cart.css';
-function Cart({ cartItems }) {
+
+function Cart({ cartItems, onRemoveFromCart, onClearCart }) {
   const totalItems = cartItems.reduce((sum, item) =>
     sum + item.quantity, 0);
   const totalPrice = cartItems.reduce((sum, item) =>
     sum + (item.prix * item.quantity), 0);
+
+  const handleRemoveFromCart = (id) => {
+    console.log('Suppression de', id);
+    onRemoveFromCart(id);
+  };
 
   if (cartItems.length === 0) {
     return (
@@ -32,6 +38,10 @@ function Cart({ cartItems }) {
               <h4>{item.nom}</h4>
               <p>{item.marque}</p>
               <p>Quantité : {item.quantity}</p>
+              <button onClick={() => handleRemoveFromCart(item.id)}>
+                Retirer
+              </button>
+
               <p className="cart-item-price">
                 {(item.prix * item.quantity).toFixed(2)}€
               </p>
@@ -43,9 +53,16 @@ function Cart({ cartItems }) {
       <div className="cart-summary">
         <h3>Total : {totalPrice.toFixed(2)}€</h3>
       </div>
+<button onClick={() => {
+  if(window.confirm("Confirmer la suppression de tous les articles ?")) {
+    onClearCart();
+  }
+}}>
+  Vider le panier
+</button>
+
     </div>
   );
 }
 
 export default Cart;
-

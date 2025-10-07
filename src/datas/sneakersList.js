@@ -1,13 +1,13 @@
-import airMax from '../assets/sneakers/airJordan.jpg'; //jordan
-import forceZoom from '../assets/sneakers/airJordan.jpg'; // Jordan
-import airJordan from '../assets/sneakers/airJordan.jpg';
-import allStar from '../assets/sneakers/chuckTaylor.jpg'; // converse
-import chuckTaylor from '../assets/sneakers/chuckTaylor.jpg';
-import runStar from '../assets/sneakers/chuckTaylor.jpg';
-import sneakersRouge from '../assets/sneakers/basketsPatch.jpg'; // Givenchy
-import basketsPatch from '../assets/sneakers/basketsPatch.jpg';
-import urbanStreet from '../assets/sneakers/basketsPatch.jpg';
-import airForce from '../assets/sneakers/airJordan.jpg';  
+import airMax from '../assets/sneakers/sandal.jpg'; //jordan
+import forceZoom from '../assets/sneakers/forceZoom.jpg'; // Jordan
+import airJordan from '../assets/sneakers/J4.jpg';
+import allStar from '../assets/sneakers/converseAll.jpg'; // converse
+import chuckTaylor from '../assets/sneakers/Chuck.jpg';
+import runStar from '../assets/sneakers/RunSatrs.jpg';
+import sneakersRouge from '../assets/sneakers/rouge.jpg'; // Givenchy
+import basketsPatch from '../assets/sneakers/basketPatch.jpg';
+import urbanStreet from '../assets/sneakers/streetGiv.jpg';
+import airForce from '../assets/sneakers/airforce.jpg';  
 
 export const sneakersList = [
   {

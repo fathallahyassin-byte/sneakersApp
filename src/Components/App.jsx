@@ -2,16 +2,16 @@ import { useState, useEffect } from 'react';
 import Banner from './Banner';
 import '../styles/App.css';
 import ShoppingList from './ShoppingList';
-import Cart from './Cart'
-
+import Cart from './Cart';
 
 function App() {
-  const [cart, setCart] = useState(() =>{
-    const savedCart =localStorage.getItem('cart');
+  const [cart, setCart] = useState(() => {
+    const savedCart = localStorage.getItem('cart');
     return savedCart ? JSON.parse(savedCart) : [];
   });
-  useEffect(() =>{
-    localStorage.setItem('cart',JSON.stringify(cart));
+
+  useEffect(() => {
+    localStorage.setItem('cart', JSON.stringify(cart));
   }, [cart]);
 
   const addToCart = (sneaker) => {
@@ -31,16 +31,32 @@ function App() {
       }
     });
   };
+
+  const removeFromCart = (itemId) => {
+    setCart((prevCart) =>
+      prevCart
+        .map(item =>
+          item.id === itemId
+            ? { ...item, quantity: item.quantity - 1 }
+            : item
+        )
+        .filter(item => item.quantity > 0)
+    );
+  };
+
+  const clearCart = () => setCart([]);
+
   return (
     <div className="App">
       <Banner />
-      <ShoppingList onAddToCart={addToCart} 
+      <ShoppingList onAddToCart={addToCart} />
+      <Cart
+        cartItems={cart}
+        onRemoveFromCart={removeFromCart}
+        onClearCart={clearCart}
       />
-      <Cart cartItems={cart} />
     </div>
-
   );
 }
 
 export default App;
-
