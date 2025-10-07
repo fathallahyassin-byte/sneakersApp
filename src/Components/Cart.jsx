@@ -1,9 +1,18 @@
-function Cart({ cartItems}) {
-  const totalItems= cartItems.reduce((sum , item) =>
-  sum + item.quantity,0)
-  const totalPrice= cartItems.reduce((sum , item) =>
-  sum + (item.prix*item.quantity),0)
+function Cart({ cartItems }) {
+  const totalItems = cartItems.reduce((sum, item) =>
+    sum + item.quantity, 0);
+  const totalPrice = cartItems.reduce((sum, item) =>
+    sum + (item.prix * item.quantity), 0);
+
   if (cartItems.length === 0) {
+    return (
+      <div className="cart">
+        <h2>Mon Panier (0)</h2>
+        <p>Votre panier est vide.</p>
+      </div>
+    );
+  }
+
   return (
     <div className="cart">
       <div className="cart-header">
@@ -12,7 +21,7 @@ function Cart({ cartItems}) {
 
       <div className="cart-items">
         {cartItems.map(item => (
-          <div key={item.id} className="cart-item">
+          <div key={item.id || item.nom} className="cart-item">
             <img
               src={item.image}
               alt={item.nom}
@@ -23,7 +32,7 @@ function Cart({ cartItems}) {
               <p>{item.marque}</p>
               <p>Quantité : {item.quantity}</p>
               <p className="cart-item-price">
-                {((item?.prix || 0) * (item?.quantity || 0)).toFixed(2)}€
+                {(item.prix * item.quantity).toFixed(2)}€
               </p>
             </div>
           </div>
@@ -31,11 +40,11 @@ function Cart({ cartItems}) {
       </div>
 
       <div className="cart-summary">
-        <h3>Total : {(totalPrice || 0).toFixed(2)}€</h3>  
+        <h3>Total : {totalPrice.toFixed(2)}€</h3>
       </div>
     </div>
   );
-}}
+}
 
 export default Cart;
 

@@ -8,7 +8,6 @@ import sneakersRouge from '../assets/sneakers/basketsPatch.jpg'; // Givenchy
 import basketsPatch from '../assets/sneakers/basketsPatch.jpg';
 import urbanStreet from '../assets/sneakers/basketsPatch.jpg';
 import airForce from '../assets/sneakers/airJordan.jpg';  
-import { useState } from 'react'
 
 export const sneakersList = [
   {
@@ -20,7 +19,7 @@ export const sneakersList = [
     esthetique: 4,
     confort: 5,
     bestSeller: true,
-    Image: airMax
+    image: airMax
   },
   {
     id: "2",
@@ -30,7 +29,7 @@ export const sneakersList = [
     style: "Training",
     esthetique: 3,
     confort: 4,
-    Image: forceZoom
+    image: forceZoom
   },
   {
     id: "3",
@@ -40,7 +39,7 @@ export const sneakersList = [
     style: "Streetwear",
     esthetique: 5,
     confort: 3,
-    Image: airJordan
+    image: airJordan
   },
   {
     id: "4",
@@ -50,7 +49,7 @@ export const sneakersList = [
     style: "Casual",
     esthetique: 4,
     confort: 4,
-    Image: allStar
+    image: allStar
   },
   {
     id: "5",
@@ -61,7 +60,7 @@ export const sneakersList = [
     esthetique: 4,
     confort: 1,
     bestSeller: true,
-    Image: chuckTaylor
+    image: chuckTaylor
 
   },
   {
@@ -72,7 +71,7 @@ export const sneakersList = [
     style: "Streetwear",
     esthetique: 3,
     confort: 1,
-    Image:runStar
+    image:runStar
   },
   {
     id: "7",
@@ -83,7 +82,7 @@ export const sneakersList = [
     esthetique: 5,
     confort: 4,
     bestSeller: true,
-    Image:sneakersRouge
+    image:sneakersRouge
   },
   {
     id: "8",
@@ -93,7 +92,7 @@ export const sneakersList = [
     style: "Urbain",
     esthetique: 4,
     confort: 4,
-    Image:basketsPatch
+    image:basketsPatch
   },
   {
     id: "9",
@@ -103,7 +102,7 @@ export const sneakersList = [
     style: "Mode",
     esthetique: 5,
     confort: 2,
-    Image:urbanStreet
+    image:urbanStreet
   },
   {
     id: "10",
@@ -113,6 +112,6 @@ export const sneakersList = [
     style: "Streetwear",
     esthetique: 3,
     confort: 5,
-    Image:airForce
+    image:airForce
   }
 ];
